@@ -286,7 +286,7 @@ def push_to_google_sheets(listings: list[dict], spreadsheet_name: str, credentia
     ]
     creds = Credentials.from_service_account_file(credentials_file, scopes=scopes)
     client = gspread.authorize(creds)
-    sheet = client.open(spreadsheet_name).sheet1
+    sheet = client.open_by_key("SPREADSHEET_ID").sheet1
     sheet.append_rows(rows, value_input_option="USER_ENTERED")
     return len(rows)
 
