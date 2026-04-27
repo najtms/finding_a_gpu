@@ -1,8 +1,8 @@
 name: OLX Scraper
 
 on:
-  schedule:
-    - cron: '40 1 * * *'  # 03:40 Sarajevo (summer UTC+2)
+#  schedule:
+#    - cron: '40 1 * * *'  # 03:40 Sarajevo (summer UTC+2)
   workflow_dispatch:
 
 jobs:
