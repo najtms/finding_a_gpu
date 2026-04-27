@@ -27,6 +27,6 @@ jobs:
           GOOGLE_CREDENTIALS: ${{ secrets.GOOGLE_CREDENTIALS }}
 
       - name: Run scraper
-        run: python olx_scraper.py --sheet-name "$GOOGLE_SHEET_NAME"
+        run: python -u olx_scraper.py --sheet-name "$GOOGLE_SHEET_NAME"
         env:
           GOOGLE_SHEET_NAME: ${{ secrets.GOOGLE_SHEET_NAME }}
