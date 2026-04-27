@@ -1,0 +1,28 @@
+# Python cache and bytecode
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# Environment files
+.env
+.env.*
+
+# Local secrets
+credentials.json
+
+# Generated scraper outputs
+olx_listings.json
+olx_seen_ids.json
+olx_listings_test.json
+olx_seen_ids_test.json
+
+# IDE/editor files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
